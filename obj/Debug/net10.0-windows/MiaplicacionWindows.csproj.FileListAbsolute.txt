@@ -1,0 +1,14 @@
+C:\Windows\System32\MiaplicacionWindows\bin\Debug\net10.0-windows\MiaplicacionWindows.exe
+C:\Windows\System32\MiaplicacionWindows\bin\Debug\net10.0-windows\MiaplicacionWindows.deps.json
+C:\Windows\System32\MiaplicacionWindows\bin\Debug\net10.0-windows\MiaplicacionWindows.runtimeconfig.json
+C:\Windows\System32\MiaplicacionWindows\bin\Debug\net10.0-windows\MiaplicacionWindows.dll
+C:\Windows\System32\MiaplicacionWindows\bin\Debug\net10.0-windows\MiaplicacionWindows.pdb
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\MiaplicacionWindows.GeneratedMSBuildEditorConfig.editorconfig
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\MiaplicacionWindows.AssemblyInfoInputs.cache
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\MiaplicacionWindows.AssemblyInfo.cs
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\MiaplicacionWindows.csproj.CoreCompileInputs.cache
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\MiaplicacionWindows.dll
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\refint\MiaplicacionWindows.dll
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\MiaplicacionWindows.pdb
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\MiaplicacionWindows.genruntimeconfig.cache
+C:\Windows\System32\MiaplicacionWindows\obj\Debug\net10.0-windows\ref\MiaplicacionWindows.dll
